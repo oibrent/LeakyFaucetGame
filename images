@@ -1,0 +1,2 @@
+faucetOn = new ImageIcon("faucet_on.png.png");
+faucetOff = new ImageIcon("faucet_off.png");
